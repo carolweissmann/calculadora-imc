@@ -46,7 +46,3 @@ Este projeto foi criado com foco em prática de fundamentos de desenvolvimento f
 - Boas práticas de organização de projeto
 - Responsividade com media queries
 
----
-
-## 📂 Estrutura do Projeto
-
